@@ -1,4 +1,6 @@
-﻿namespace SenacLojas.Models
+﻿using System.ComponentModel.DataAnnotations;
+
+namespace SenacLojas.Models
 {
     public class SalesRecords
     {
@@ -10,6 +12,7 @@
 
         public SaleStatus Status { get; set; }
 
+        [Display(Name ="Seller's Name")]
         public int SellerId { get; set; }
 
         public Seller Seller { get; set; }

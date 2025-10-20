@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "O2s54qO4V9Mek5RYwUTI+vKQMe8O9/icCFeDA459NoafWeNULls0wBl49WQ1wYN958nkvP3lTw8PHT7zNkSeIQ==",
+  "dgSpecHash": "WXDhg4afS/l3ZE8kKBxkwoxdCVDJXHcSqFGjm/fvhtBUmI8DK529ofMAEcVYWquiQOHb97KMg1LwCZZZQoRnSg==",
   "success": true,
-  "projectFilePath": "C:\\Users\\03233619006\\Source\\Repos\\SenacLojas2\\SenacLojas\\SenacLojas.csproj",
+  "projectFilePath": "C:\\Users\\03233619006\\source\\repos\\SenacLojas2\\SenacLojas\\SenacLojas.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\03233619006\\.nuget\\packages\\humanizer\\2.14.1\\humanizer.2.14.1.nupkg.sha512",
     "C:\\Users\\03233619006\\.nuget\\packages\\humanizer.core\\2.14.1\\humanizer.core.2.14.1.nupkg.sha512",

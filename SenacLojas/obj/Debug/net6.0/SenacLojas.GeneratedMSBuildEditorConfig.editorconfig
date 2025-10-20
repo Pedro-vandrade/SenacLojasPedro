@@ -9,77 +9,113 @@ build_property.EnforceExtendedAnalyzerRules =
 build_property._SupportedPlatformList = Linux,macOS,Windows
 build_property.RootNamespace = SenacLojas
 build_property.RootNamespace = SenacLojas
-build_property.ProjectDir = C:\Users\03233619006\Source\Repos\SenacLojas2\SenacLojas\
+build_property.ProjectDir = C:\Users\03233619006\source\repos\SenacLojas2\SenacLojas\
 build_property.RazorLangVersion = 6.0
 build_property.SupportLocalizedComponentNames = 
 build_property.GenerateRazorMetadataSourceChecksumAttributes = 
-build_property.MSBuildProjectDirectory = C:\Users\03233619006\Source\Repos\SenacLojas2\SenacLojas
+build_property.MSBuildProjectDirectory = C:\Users\03233619006\source\repos\SenacLojas2\SenacLojas
 build_property._RazorSourceGeneratorDebug = 
 
-[C:/Users/03233619006/Source/Repos/SenacLojas2/SenacLojas/Views/Departments/Create.cshtml]
+[C:/Users/03233619006/source/repos/SenacLojas2/SenacLojas/Views/Departments/Create.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcRGVwYXJ0bWVudHNcQ3JlYXRlLmNzaHRtbA==
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/03233619006/Source/Repos/SenacLojas2/SenacLojas/Views/Departments/Delete.cshtml]
+[C:/Users/03233619006/source/repos/SenacLojas2/SenacLojas/Views/Departments/Delete.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcRGVwYXJ0bWVudHNcRGVsZXRlLmNzaHRtbA==
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/03233619006/Source/Repos/SenacLojas2/SenacLojas/Views/Departments/Details.cshtml]
+[C:/Users/03233619006/source/repos/SenacLojas2/SenacLojas/Views/Departments/Details.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcRGVwYXJ0bWVudHNcRGV0YWlscy5jc2h0bWw=
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/03233619006/Source/Repos/SenacLojas2/SenacLojas/Views/Departments/Edit.cshtml]
+[C:/Users/03233619006/source/repos/SenacLojas2/SenacLojas/Views/Departments/Edit.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcRGVwYXJ0bWVudHNcRWRpdC5jc2h0bWw=
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/03233619006/Source/Repos/SenacLojas2/SenacLojas/Views/Departments/Index.cshtml]
+[C:/Users/03233619006/source/repos/SenacLojas2/SenacLojas/Views/Departments/Index.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcRGVwYXJ0bWVudHNcSW5kZXguY3NodG1s
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/03233619006/Source/Repos/SenacLojas2/SenacLojas/Views/Home/Index.cshtml]
+[C:/Users/03233619006/source/repos/SenacLojas2/SenacLojas/Views/Home/Index.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSG9tZVxJbmRleC5jc2h0bWw=
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/03233619006/Source/Repos/SenacLojas2/SenacLojas/Views/Home/Privacy.cshtml]
+[C:/Users/03233619006/source/repos/SenacLojas2/SenacLojas/Views/Home/Privacy.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSG9tZVxQcml2YWN5LmNzaHRtbA==
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/03233619006/Source/Repos/SenacLojas2/SenacLojas/Views/Products/Create.cshtml]
+[C:/Users/03233619006/source/repos/SenacLojas2/SenacLojas/Views/Products/Create.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcUHJvZHVjdHNcQ3JlYXRlLmNzaHRtbA==
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/03233619006/Source/Repos/SenacLojas2/SenacLojas/Views/Products/Delete.cshtml]
+[C:/Users/03233619006/source/repos/SenacLojas2/SenacLojas/Views/Products/Delete.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcUHJvZHVjdHNcRGVsZXRlLmNzaHRtbA==
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/03233619006/Source/Repos/SenacLojas2/SenacLojas/Views/Products/Details.cshtml]
+[C:/Users/03233619006/source/repos/SenacLojas2/SenacLojas/Views/Products/Details.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcUHJvZHVjdHNcRGV0YWlscy5jc2h0bWw=
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/03233619006/Source/Repos/SenacLojas2/SenacLojas/Views/Products/Edit.cshtml]
+[C:/Users/03233619006/source/repos/SenacLojas2/SenacLojas/Views/Products/Edit.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcUHJvZHVjdHNcRWRpdC5jc2h0bWw=
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/03233619006/Source/Repos/SenacLojas2/SenacLojas/Views/Products/Index.cshtml]
+[C:/Users/03233619006/source/repos/SenacLojas2/SenacLojas/Views/Products/Index.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcUHJvZHVjdHNcSW5kZXguY3NodG1s
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/03233619006/Source/Repos/SenacLojas2/SenacLojas/Views/Shared/Error.cshtml]
+[C:/Users/03233619006/source/repos/SenacLojas2/SenacLojas/Views/SalesRecords/Create.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2FsZXNSZWNvcmRzXENyZWF0ZS5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/03233619006/source/repos/SenacLojas2/SenacLojas/Views/SalesRecords/Delete.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2FsZXNSZWNvcmRzXERlbGV0ZS5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/03233619006/source/repos/SenacLojas2/SenacLojas/Views/SalesRecords/Details.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2FsZXNSZWNvcmRzXERldGFpbHMuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/03233619006/source/repos/SenacLojas2/SenacLojas/Views/SalesRecords/Edit.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2FsZXNSZWNvcmRzXEVkaXQuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/03233619006/source/repos/SenacLojas2/SenacLojas/Views/SalesRecords/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2FsZXNSZWNvcmRzXEluZGV4LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/03233619006/source/repos/SenacLojas2/SenacLojas/Views/Sellers/Create.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2VsbGVyc1xDcmVhdGUuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/03233619006/source/repos/SenacLojas2/SenacLojas/Views/Sellers/Details.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2VsbGVyc1xEZXRhaWxzLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/03233619006/source/repos/SenacLojas2/SenacLojas/Views/Sellers/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2VsbGVyc1xJbmRleC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/03233619006/source/repos/SenacLojas2/SenacLojas/Views/Sellers/Report.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2VsbGVyc1xSZXBvcnQuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/03233619006/source/repos/SenacLojas2/SenacLojas/Views/Shared/Error.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXEVycm9yLmNzaHRtbA==
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/03233619006/Source/Repos/SenacLojas2/SenacLojas/Views/Shared/_ValidationScriptsPartial.cshtml]
+[C:/Users/03233619006/source/repos/SenacLojas2/SenacLojas/Views/Shared/_ValidationScriptsPartial.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXF9WYWxpZGF0aW9uU2NyaXB0c1BhcnRpYWwuY3NodG1s
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/03233619006/Source/Repos/SenacLojas2/SenacLojas/Views/_ViewImports.cshtml]
+[C:/Users/03233619006/source/repos/SenacLojas2/SenacLojas/Views/_ViewImports.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcX1ZpZXdJbXBvcnRzLmNzaHRtbA==
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/03233619006/Source/Repos/SenacLojas2/SenacLojas/Views/_ViewStart.cshtml]
+[C:/Users/03233619006/source/repos/SenacLojas2/SenacLojas/Views/_ViewStart.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcX1ZpZXdTdGFydC5jc2h0bWw=
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/03233619006/Source/Repos/SenacLojas2/SenacLojas/Views/Shared/_Layout.cshtml]
+[C:/Users/03233619006/source/repos/SenacLojas2/SenacLojas/Views/Shared/_Layout.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXF9MYXlvdXQuY3NodG1s
 build_metadata.AdditionalFiles.CssScope = b-cu9rquxkj3

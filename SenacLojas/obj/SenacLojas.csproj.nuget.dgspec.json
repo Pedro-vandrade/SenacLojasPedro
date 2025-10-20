@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\03233619006\\Source\\Repos\\SenacLojas2\\SenacLojas\\SenacLojas.csproj": {}
+    "C:\\Users\\03233619006\\source\\repos\\SenacLojas2\\SenacLojas\\SenacLojas.csproj": {}
   },
   "projects": {
-    "C:\\Users\\03233619006\\Source\\Repos\\SenacLojas2\\SenacLojas\\SenacLojas.csproj": {
+    "C:\\Users\\03233619006\\source\\repos\\SenacLojas2\\SenacLojas\\SenacLojas.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\03233619006\\Source\\Repos\\SenacLojas2\\SenacLojas\\SenacLojas.csproj",
+        "projectUniqueName": "C:\\Users\\03233619006\\source\\repos\\SenacLojas2\\SenacLojas\\SenacLojas.csproj",
         "projectName": "SenacLojas",
-        "projectPath": "C:\\Users\\03233619006\\Source\\Repos\\SenacLojas2\\SenacLojas\\SenacLojas.csproj",
+        "projectPath": "C:\\Users\\03233619006\\source\\repos\\SenacLojas2\\SenacLojas\\SenacLojas.csproj",
         "packagesPath": "C:\\Users\\03233619006\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\03233619006\\Source\\Repos\\SenacLojas2\\SenacLojas\\obj\\",
+        "outputPath": "C:\\Users\\03233619006\\source\\repos\\SenacLojas2\\SenacLojas\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
           "C:\\Users\\03233619006\\AppData\\Roaming\\NuGet\\NuGet.Config",
